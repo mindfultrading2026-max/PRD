@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html,
+body {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-white text-slate-900 antialiased;
+}
+
+::selection {
+  background: theme('colors.brand.100');
+}
+
+@layer base {
+  body {
+    @apply text-[15.5px] leading-7 text-slate-600 font-normal;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply text-slate-900 font-semibold tracking-tight;
+  }
+
+  h1 {@apply text-[46px] leading-[1.1] font-medium;}
+  h2 {@apply text-[32px] leading-[1.15] font-semibold;}
+  h3 {@apply text-[24px] leading-[1.2];}
+
+  p {@apply text-slate-600 leading-7;}
+}
+
